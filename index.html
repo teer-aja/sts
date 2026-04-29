@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark Mode Toggle</title>
+    <style>
+      .box {
+        width: 200px;
+        height: 200px;
+        border: 1px solid black;
+        margin-top: 20px;
+      }
+
+      .white {
+        background-color: white;
+        transition: 0.9 s;
+      }
+
+      .background {
+        margin-top: 20px;
+        background: transparent;
+        border: none;
+      }
+
+      .body {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="target" class="box"></div>
+    <button>🌙</button>
+    <button id="body" class="background"></button>
+  </body>
+  <script>
+    Tombol.addEventListener("click", function () {
+      alert("Tombol diklik!");
+    });
+  </script>
+</html>
